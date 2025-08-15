@@ -124,9 +124,21 @@ python app.py
 
 ## ✍️ Author
 
-**Suraj Prasanth**  
+**Rishikesh TR**
+B.Tech ELC @ Amrita Vishwa Vidyapeetham  
+Location: Thrissur, India
+
+**Suraj Prasanth**
 B.Tech ELC @ Amrita Vishwa Vidyapeetham  
 Location: Palakkad, India
+
+**R Kashinathan**
+B.Tech ELC @ Amrita Vishwa Vidyapeetham  
+Location: Kollam, India
+
+**Vaishnav B Ajith**
+B.Tech ELC @ Amrita Vishwa Vidyapeetham  
+Location: Thrissur, India
 
 ---
 
